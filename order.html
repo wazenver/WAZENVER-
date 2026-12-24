@@ -17,7 +17,7 @@ a,button{display:block;width:100%;max-width:420px;margin:12px auto;padding:14px;
 </style></head><body>
 <h1>WAZENVER</h1>
 <div class="slip"><div class="ok">✓</div><div id="qrbox"><h2 id="num"></h2><div id="qr"></div>
-<p class="guide"><b>IPAKITA ITO SA COUNTER</b><br>1. Buksan ang page na ito sa counter.<br>2. Ipa-scan ang QR code.<br>3. Magbayad at hintayin ang order mo.<br><small>Tip: i-screenshot mo para hindi mawala.</small></p></div><pre id="t"></pre></div>
+<p class="guide"><b>IPAKITA ITO SA COUNTER</b><br>1. Buksan ang page na ito sa counter.<br>2. Ipa-scan ang QR code.<br>3. Magbayad at hintayin ang order mo.<br><small>Walang load? Hindi na kailangan ang Messenger, ipa-scan lang ang QR.</small><br><small>Tip: i-screenshot mo para hindi mawala.</small></p></div><pre id="t"></pre></div>
 <p id="note">Copy your order, open Messenger, long-press the message box, Paste, then Send.</p>
 <a id="go" href="https://m.me/gutierrez.johnwisly" target="_blank" rel="noopener">Copy &amp; open Messenger</a>
 <button id="copy" class="alt">Copy order</button>
@@ -2350,4 +2350,5 @@ if(no){
 }else document.getElementById('qrbox').hidden=true;
 addEventListener('hashchange',()=>location.reload());
 </script>
+<script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});</script>
 </body></html>

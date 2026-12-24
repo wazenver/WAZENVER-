@@ -277,5 +277,6 @@ $('fb').onclick=()=>{
 $('go').addEventListener('click',()=>{clearTimeout(timer);copyText(orderText)});
 $('modal').addEventListener('close',()=>{clearTimeout(timer);$('go').hidden=true});
 </script>
+<script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});</script>
 </body>
 </html>

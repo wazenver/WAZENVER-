@@ -219,5 +219,6 @@ document.documentElement.classList.add('js');
 const io=new IntersectionObserver(l=>l.forEach(x=>x.target.classList.toggle('in',x.isIntersecting)),{rootMargin:'0px 0px -40px 0px'});
 document.querySelectorAll('section:not(.hero)').forEach(x=>io.observe(x));
 </script>
+<script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});</script>
 </body>
 </html>
